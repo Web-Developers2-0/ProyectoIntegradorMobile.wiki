@@ -1,4 +1,4 @@
-# Esta wiki corresponde al Proyecto Integrador II, del Modulo Programador de Aplicaciones para Móviles - ISPC (Instituto Superior Politécnico Córdoba) - 2024
+# Esta wiki corresponde al Proyecto Integrador II, del Modulo Programador de Aplicaciones Móviles - ISPC (Instituto Superior Politécnico Córdoba) - 2024
 
 ## Desarrolladores:
 1. Gonzalo Abel Olmedo - **SCRUM MASTER**
