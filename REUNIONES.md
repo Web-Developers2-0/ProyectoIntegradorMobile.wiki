@@ -19,6 +19,9 @@ Durante esta reunión, se discutió la transición del proyecto de una página w
 - Compartir en Discord los enlaces importantes y el Excel del cronograma.
 - Participar en la definición de los requerimientos de la nueva app móvil.
 
+---
+
+
 ### 2) **Reunión - Daily (16/08/2024)**
 
 En esta reunión, se revisaron las condiciones técnicas para el correcto desarrollo de la aplicación móvil. También se discutió la necesidad de despejar dudas acerca del diseño para, a partir de ello, especificar los requerimientos del sistema (IEE 830 e Historias de Usuario). Se propuso investigar en el mercado aplicaciones similares para tener un modelo hacia el cual apuntar.
