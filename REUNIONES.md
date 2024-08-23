@@ -36,9 +36,16 @@ Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Pau
 
 ---
 
-### 3) **Reunión - Daily (21/08/2024)**
+### 4) **Reunión - Daily (21/08/2024)**
 
 En esta reunión vimos los avances que tuvo cada uno de lo que fue estudiando por su cuenta, y luego decidimos que el dia de mañana cada uno tenga dos historias de usuario completas para poder avanzar. Y ademas ver el versionado para Android Studio.
+
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
+---
+### 5) **Reunión - Daily (22/08/2024)**
+
+El día de hoy repasamos los avances y las dudas que consultamos en la clase. Se dividieron los temas para investigar hasta el día sábado 24/08. Revisamos las historias de usuarios que cada integrante propuso y continuamos mejorando los criterios de aceptación.  
 
 Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
 
