@@ -24,3 +24,10 @@ Durante esta reunión, se discutió la transición del proyecto de una página w
 En esta reunión, se revisaron las condiciones técnicas para el correcto desarrollo de la aplicación móvil. También se discutió la necesidad de despejar dudas acerca del diseño para, a partir de ello, especificar los requerimientos del sistema (IEE 830 e Historias de Usuario). Se propuso investigar en el mercado aplicaciones similares para tener un modelo hacia el cual apuntar.
 
 ---
+
+### 3) **Reunión - Daily (20/08/2024)**
+
+En esta reunión Compartimos información y los distintos conceptos adquiridos, fortaleciendo asi los saberes de manera colectiva. Aportando nuevas ideas para las historias de Usuario. Nos pasamos Documentos, videos y referencias de las materias de este cuatrimestre.
+
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+---
