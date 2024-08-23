@@ -32,3 +32,13 @@ En esta reunión Compartimos información y los distintos conceptos adquiridos, 
 Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
 
 ---
+
+### 3) **Reunión - Daily (21/08/2024)**
+
+En esta reunión vimos los avances que tuvo cada uno de lo que fue estudiando por su cuenta, y luego decidimos que el dia de mañana cada uno tenga dos historias de usuario completas para poder avanzar. Y ademas ver el versionado para Android Studio.
+
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
+---
+
+
