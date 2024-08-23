@@ -30,4 +30,5 @@ En esta reunión, se revisaron las condiciones técnicas para el correcto desarr
 En esta reunión Compartimos información y los distintos conceptos adquiridos, fortaleciendo asi los saberes de manera colectiva. Aportando nuevas ideas para las historias de Usuario. Nos pasamos Documentos, videos y referencias de las materias de este cuatrimestre.
 
 Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
 ---
