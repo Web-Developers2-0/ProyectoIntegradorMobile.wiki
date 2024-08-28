@@ -52,3 +52,14 @@ Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Pau
 ---
 
 
+### 6) **Reunión - Daily (27/08/2024)**
+
+En la reunion de hoy organizamos y debatimos de manera grupal, las historias de usuarios juntos sus criterios de aceptación  aportadas por cada integrante. Donde algunas en especifico, ya les asignamos las TK correspondientes al sprint 0. Decidimos continuar mañana 28/08 para finalizar la carga de las mismas en las issues.
+ 
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
+---
+
+
+
+
