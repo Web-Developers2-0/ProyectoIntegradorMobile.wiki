@@ -68,6 +68,7 @@ Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Pau
 Nos reunimos para reflexionar sobre el sprint anterior y buscar oportunidades de mejora. Discutimos los puntos positivos y negativos. acompañamos con un plan de acción las ideas a mejorar para el próximo Sprint. Utilizamos la plantilla de la página web IdeaBoardz, para una mejor visualización de las eficiencias, deficiencias y planes de acción. 
 Link IdeaBoardz: https://ideaboardz.com/for/Retrospective%20Sprint%200/5369890
 link archivo PDF del tablero IdeaBoardz: https://drive.google.com/file/d/1LJq1PT4SEsWztWsSQvULjxjlE4dHFMT0/view?usp=sharing 
+
 Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
 
 ---
