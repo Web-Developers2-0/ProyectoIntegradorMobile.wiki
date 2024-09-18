@@ -60,7 +60,8 @@ Backups automáticos y regulares de la base de datos y sistemas críticos.
 Revisión continua del plan para adaptarse a nuevas amenazas, tecnologías o cambios en la estructura organizacional.
 
 
-- Algunos de los ejemplos en lo que se pensó para llegar al plan de seguridad fueron 
+
+ Algunos de los ejemplos en lo que se pensó para llegar al plan de seguridad fueron 
 
 
 ### Identificación de Activos y Riesgos
