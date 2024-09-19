@@ -88,5 +88,12 @@ Durante esta reunión se revisaron cuestiones relativas al diseño de figma, y c
 - Compartir en Discord los enlaces importantes y el Excel del cronograma.
 - Participar en la definición de los requerimientos de la nueva app móvil.
 
+### ultima) **Reunión - Daily (18/09/2024)**
+
+Realizamos los ultimos cambios sobre el sprint 1, pulleamos y pusheamos a la rama develop y luego a la main los cambios finales. Verificamos los test case que realizamos y terminamos de completar la wiki.
+
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
+
 ---
 
