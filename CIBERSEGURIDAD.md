@@ -59,9 +59,17 @@ Backups automáticos y regulares de la base de datos y sistemas críticos.
 
 Revisión continua del plan para adaptarse a nuevas amenazas, tecnologías o cambios en la estructura organizacional.
 
+## GESTIÓN DE ACCESO Y PRIVILEGIOS
+
+Su propósito principal es garantizar que solo las personas autorizadas tengan acceso a los recursos críticos de una aplicación o sistema, y que este acceso se conceda de manera controlada y acorde con las necesidades y responsabilidades de cada usuario.
+* Principio de menor privilegio: Los usuarios solo deben tener acceso a los recursos que necesitan para realizar su trabajo. Esto minimiza el riesgo de accesos innecesarios a información confidencial o sistemas críticos.
+* Autenticación multifactor (MFA): Para añadir una capa adicional de seguridad, es recomendable implementar la autenticación multifactor, especialmente para usuarios que acceden a información crítica, como administradores y personal con privilegios elevados.
+* Revisión periódica de accesos: Es necesario revisar periódicamente quién tiene acceso a qué recursos, para detectar posibles accesos no autorizados o innecesarios y ajustar los permisos en función de los cambios en las responsabilidades del personal o las necesidades del sistema.
 
 
- Algunos de los ejemplos en lo que se pensó para llegar al plan de seguridad fueron 
+## CASO DE EJEMPLO
+
+Algunos de los ejemplos en lo que se pensó para llegar al plan de seguridad fueron 
 
 
 ### Identificación de Activos y Riesgos
