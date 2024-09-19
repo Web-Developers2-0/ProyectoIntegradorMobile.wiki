@@ -125,7 +125,7 @@ Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Pau
 
 
 
-### 11) **Reunión - Daily (13/09/2024)**
+### 12) **Reunión - Daily (13/09/2024)**
 
 En la reunion de hoy se compartieron los avances de cada uno. Se habló sobre el testing y se mostraron ejemplos prácticos de la materia. Compartimos el concepto de ciberseguridad y que entendiamos por ella. Compartimos parte de la legislación actual y comparamos con normas internacionales por la accesibilidad de algunos integrantes al material de un curso de Ciberseguridad de Google. Acordamos reunirnos el 16/09.
  
@@ -133,8 +133,23 @@ Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Pau
 
 ---
 
+### 13) **Reunión - Daily (15/09/2024)**
 
-### ultima) **Reunión - Daily (18/09/2024)**
+En la Reunion de hoy resolvimos cuestiones relacionadas en androidStudio, complicaciones en la creación de las activitys y en la carga de datos. Debatimos maneras de como corregir fallos.
+ 
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
+---
+### 14) **Reunión - Daily (17/09/2024)**
+
+En la reunion de hoy se compartieron los avances generados en los días trascurridos. Nos comunicabamos en los distintos medios que utilizamos(Discord, Whatsapp), se empezaron a subir las activitys a la develop, A compartir los test-case que hicieron cada uno. 
+ 
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
+---
+
+
+### 15) **Reunión - Daily (18/09/2024)**
 
 Realizamos los ultimos cambios sobre el sprint 1, pulleamos y pusheamos a la rama develop y luego a la main los cambios finales. Verificamos los test case que realizamos y terminamos de completar la wiki.
 
