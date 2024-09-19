@@ -74,4 +74,19 @@ Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Pau
 ---
 
 
+## Sprint 1
+
+### 8) **Reunión - Planning (4/09/2024)**
+
+Durante esta reunión se revisaron cuestiones relativas al diseño de figma, y como encarar las activitys sin funcionalidad. Se pensaron como integrar la lógica, así como la vinculación de las mismas mediante Java. 
+
+**Aspectos Generales:**
+
+- Diseñar las pantalla y el flujo de usuario en Figma.
+- Diseñar test cases acordes a los escenarios planteados en el sprint 0
+- Pensar un plan de seguridad, diseñar las políticas y aplicarlas en relación al proyecto
+- Compartir en Discord los enlaces importantes y el Excel del cronograma.
+- Participar en la definición de los requerimientos de la nueva app móvil.
+
+---
 
