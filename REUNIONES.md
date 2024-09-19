@@ -94,7 +94,7 @@ Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Pau
 ---
 
 
-### 9) **Reunión - Daily (07/08/2024)**
+### 9) **Reunión - Daily (07/09/2024)**
 
 En la reunion de hoy nos comunicamos para ver los avances de estudios de cada uno. Aportamos ideas, nos incentivamos a investigar, haciendo preguntas simples con sus respuestas simples sobre los nuevos conceptos de la curasada. Material que compartimos por medio de Discord.
  
@@ -104,14 +104,25 @@ Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Pau
 ---
 
 
-### 10) **Reunión - Daily (09/08/2024)**
+### 10) **Reunión - Daily (09/09/2024)**
 
 Nos reunimos para  revisar los diseños de las activitys generados en la Herramienta Figma. En el transcurso de los días, Elegimos paleta de colores, tipografía e iconos posibles para utilizar, y sobre las activitys posibles a recrear. También se debatió la posibilidad de modalidad ligth/dark. Todo Con la intencionalidad de tener un camino definido. Dando comienzo a la división de activitys por integrante para el desarrollo.
- link: [Figma Mobile App Planet Super Heroes](https://www.figma.com/design/hqPUf4Nwd2JQWRW7fNFqpy/Prototipo-Mobile-App-Planet-Super-Heroes?node-id=0-1&node-type=canvas&t=WCw4S0sxivpCU4Hj-0)
+ 
+link: [Figma Mobile App Planet Super Heroes](https://www.figma.com/design/hqPUf4Nwd2JQWRW7fNFqpy/Prototipo-Mobile-App-Planet-Super-Heroes?node-id=0-1&node-type=canvas&t=WCw4S0sxivpCU4Hj-0)
  
 Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
 
 ---
+
+### 11) **Reunión - Daily (11/09/2024)**
+
+En la reunion de hoy se subio el proyecto base y los recursos compartidos de la app movil en la rama develop para trabajar en ello. 
+Compartimos avances y ayudamos en los inconvenientes que se fueron generando en las prácticas creando las activitys. Aun así seguimos investigando por el basto material. acordamos reunirnos en tres días compartiendo avances.
+ 
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
+---
+
 
 ### ultima) **Reunión - Daily (18/09/2024)**
 
