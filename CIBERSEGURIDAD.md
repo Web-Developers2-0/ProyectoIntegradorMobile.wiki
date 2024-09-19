@@ -10,6 +10,7 @@ Para la planificación del sistema de gestión de seguridad de la información, 
 * MONITOREO
 * NORMAS
 * PLAN DE RECUPERACIÓN
+* GESTIÓN DE ACCESO Y PRIVILEGIOS
 
 ## IDENTIFICACIÓN DE RIESGOS 
 
