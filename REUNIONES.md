@@ -124,6 +124,16 @@ Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Pau
 ---
 
 
+
+### 11) **Reunión - Daily (13/09/2024)**
+
+En la reunion de hoy se compartieron los avances de cada uno. Se habló sobre el testing y se mostraron ejemplos prácticos de la materia. Compartimos el concepto de ciberseguridad y que entendiamos por ella. Compartimos parte de la legislación actual y comparamos con normas internacionales por la accesibilidad de algunos integrantes al material de un curso de Ciberseguridad de Google. Acordamos reunirnos el 16/09.
+ 
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
+---
+
+
 ### ultima) **Reunión - Daily (18/09/2024)**
 
 Realizamos los ultimos cambios sobre el sprint 1, pulleamos y pusheamos a la rama develop y luego a la main los cambios finales. Verificamos los test case que realizamos y terminamos de completar la wiki.
