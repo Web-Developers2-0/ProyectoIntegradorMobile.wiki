@@ -88,6 +88,7 @@ Durante esta reunión se revisaron cuestiones relativas al diseño de figma, y c
 - Compartir en Discord los enlaces importantes y el Excel del cronograma.
 - Participar en la definición de los requerimientos de la nueva app móvil.
 
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
 
 
 ---
@@ -100,9 +101,17 @@ En la reunion de hoy nos comunicamos para ver los avances de estudios de cada un
 Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
 
 ---
+---
 
 
+### 10) **Reunión - Daily (09/08/2024)**
 
+Nos reunimos para  revisar los diseños de las activitys generados en la Herramienta Figma. En el transcurso de los días, Elegimos paleta de colores, tipografía e iconos posibles para utilizar, y sobre las activitys posibles a recrear. También se debatió la posibilidad de modalidad ligth/dark. Todo Con la intencionalidad de tener un camino definido. Dando comienzo a la división de activitys por integrante para el desarrollo.
+ link: [Figma Mobile App Planet Super Heroes](https://www.figma.com/design/hqPUf4Nwd2JQWRW7fNFqpy/Prototipo-Mobile-App-Planet-Super-Heroes?node-id=0-1&node-type=canvas&t=WCw4S0sxivpCU4Hj-0)
+ 
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
+---
 
 ### ultima) **Reunión - Daily (18/09/2024)**
 
