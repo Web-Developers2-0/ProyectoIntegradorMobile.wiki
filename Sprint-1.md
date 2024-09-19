@@ -15,3 +15,7 @@ https://1drv.ms/w/c/30f6757d969377b5/EawzWwHYhClMtY4xD0QIrsIBrAAknYztBlJZ_O_My0T
 
 ## Historias Usuario - Proyecto Integrador II (2024): 
 https://1drv.ms/x/c/30f6757d969377b5/ESdBnN3mJolKl6D63zbCWgMBdcOai_ivvGK8T_PUYZFz8Q?e=KGj3Mo
+
+
+## Test Case - Proyecto Integrador II (2024): 
+https://docs.google.com/spreadsheets/d/11SA8NfmLn1Otesp3XmV4BOo9hCQ05P8g/edit?usp=sharing&ouid=110071860527330059577&rtpof=true&sd=true
