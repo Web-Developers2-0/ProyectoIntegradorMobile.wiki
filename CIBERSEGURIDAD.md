@@ -119,3 +119,6 @@ Probar el plan de recuperación al menos una vez al año mediante simulaciones q
 
 Cada seis meses, revisar y actualizar el plan de seguridad para adaptarse a las nuevas amenazas emergentes como el auge del ransomware o cambios en las políticas de cumplimiento.
 
+###  Gestión de Acceso y Privilegios
+
+Implementar un control de acceso basado en roles (RBAC) para limitar el acceso a la información crítica solo a personal autorizado. Aplicar autenticación multifactor (MFA) para los administradores con privilegios elevados. Realizar revisiones periódicas de los permisos y monitorear los accesos a través de registros centralizados para detectar posibles accesos no autorizados.
