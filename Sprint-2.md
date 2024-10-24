@@ -1,7 +1,7 @@
 ## Desarrolladores:
 1. Gonzalo Abel Olmedo - **SCRUM MASTER**
 2. Emilce Lucia Nicole Robles - **Team Developer**
-3. Verónica Cecilia Vargas - **Team Developer**~~
+3. ~~Verónica Cecilia Vargas - **Team Developer**~~
 4. Noah Nicanor Peralta Cassutti - **Team Developer**
 5. Santiago Nicolas Bertorello - **Team Developer**
 6. Paula Velez - **Team Developer**
