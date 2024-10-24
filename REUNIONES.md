@@ -158,3 +158,50 @@ Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Pau
 
 ---
 
+## Sprint 2
+
+### 16) **Reunión - Planning (23/09/2024)**
+
+Se realizó un Plan de Acción ajustado para completar el SPRINT 2 con objetivos claros por semana. División de tareas y material de estudio para cada miembro del equipo. Se pudieron arreglar problemas que tenían algunos compañeros en sus computadoras trabajando en diferentes canales de voz de Discord.
+
+
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
+
+
+---
+
+
+### 17) **Reunión - Daily (25/09/2024)**
+
+Comentamos los avances que tuvimos en cada tarea asignada y se fijaron algunos puntos para mejorar. Se mostraron los modelos finales en Figma para continuar los diseños de activities, las funcionalidades y lógica que debemos implementar en cada pantalla.
+
+
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
+---
+---
+
+
+### 18) **Reunión - Daily (27/09/2024)**
+
+Relevamiento sobre los puntos cumplidos. Organización para finalizar los objetivos de la semana. 
+
+
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
+
+
+
+
+### 19) **Reunión - Daily (02/10/2024)**
+
+En la reunion de hoy se compartieron los avances de cada uno. Se habló sobre el testing y se mostraron ejemplos prácticos de la materia. Compartimos el concepto de ciberseguridad y que entendiamos por ella. Compartimos parte de la legislación actual y comparamos con normas internacionales por la accesibilidad de algunos integrantes al material de un curso de Ciberseguridad de Google. Acordamos reunirnos el 16/09.
+ 
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
+-
+
+
+
+
