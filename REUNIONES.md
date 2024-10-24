@@ -195,3 +195,23 @@ Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Ana Paula Velez, Pamela 
 Se hizo una revisión de los avances en las pruebas de autenticación con JWT. Se establecieron objetivos de validación para las siguientes pruebas y se asignaron las tareas pendientes a cada integrante para completar los test cases de ciberseguridad y asegurar el cumplimiento de los criterios de aceptación.
 
 Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
+
+### 23) **Reunión - Daily (11/10/2024)**
+En esta reunión se priorizaron los bugs encontrados en las últimas pruebas realizadas. Se discutieron los más críticos relacionados con la pantalla de registro y las inconsistencias en la interfaz de usuario. Durante la sesión, se intentaron implementar algunas medidas de seguridad, pero se detectó que estas generaban nuevos bugs, por lo que se decidió posponer su implementación para evitar más retrasos en el deploy. Las correcciones urgentes fueron distribuidas entre los desarrolladores con deadlines ajustados.
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
+### 24) **Reunión - Daily (16/10/2024)**
+Durante esta sesión, se revisaron los bugs corregidos y se asignaron nuevas tareas a los desarrolladores. Se discutieron mejoras en la navegación de las pantallas y problemas menores en la funcionalidad de las pruebas de login. Las medidas de seguridad que se habían intentado implementar seguían generando conflictos con otras funcionalidades, por lo que se acordó trabajar en una solución más integrada en los próximos sprints. Se comenzó a planificar el deploy de los fixes más urgentes.
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
+### 25) **Reunión - Daily (18/10/2024)**
+Se hizo un balance de los bugs corregidos y se verificaron los fixes aplicados en el ambiente de pruebas. Se discutió sobre los resultados de las pruebas de UI y se determinó que quedaba pendiente mejorar la accesibilidad en algunas secciones. Además, se volvió a tratar el tema de las medidas de seguridad, que al ser la causa de nuevos errores se decidió posponerlas. 
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
+### 26) **Reunión - Deploy (23/10/2024)**
+Se realizó el deploy de los fixes priorizados, enfocados en la corrección de errores críticos y mejoras en la interfaz de usuario. Las medidas de seguridad quedaron pendientes para el siguiente sprint, ya que durante los intentos de implementación generaron varios bugs que impactaron en otras funcionalidades. El equipo se comprometió a trabajar en una solución más estable para el siguiente ciclo de desarrollo.
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+
+### 27) **Reunión - Retrospectiva (24/10/2024)**
+La retrospectiva del Sprint 2 se llevará a cabo en la noche de hoy. Durante esta reunión, se analizarán los logros alcanzados y los desafíos enfrentados a lo largo del sprint.
