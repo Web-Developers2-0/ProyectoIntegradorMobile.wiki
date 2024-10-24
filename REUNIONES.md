@@ -161,47 +161,37 @@ Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Pau
 ## Sprint 2
 
 ### 16) **Reunión - Planning (23/09/2024)**
-
-Se realizó un Plan de Acción ajustado para completar el SPRINT 2 con objetivos claros por semana. División de tareas y material de estudio para cada miembro del equipo. Se pudieron arreglar problemas que tenían algunos compañeros en sus computadoras trabajando en diferentes canales de voz de Discord.
-
+Se realizó un Plan de Acción ajustado para completar el SPRINT 2 con objetivos claros por semana. Se dividieron tareas y material de estudio para cada miembro del equipo. Además, se solucionaron problemas técnicos que afectaban a algunos compañeros trabajando en canales de voz de Discord.
 
 Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
 
-
-
----
-
-
-### 17) **Reunión - Daily (25/09/2024)**
-
-Comentamos los avances que tuvimos en cada tarea asignada y se fijaron algunos puntos para mejorar. Se mostraron los modelos finales en Figma para continuar los diseños de activities, las funcionalidades y lógica que debemos implementar en cada pantalla.
-
+### 17) ### Reunión - Daily (25/09/2024)
+Comentamos los avances que tuvimos en cada tarea asignada y se fijaron algunos puntos para mejorar. Se mostraron los modelos finales en Figma para continuar con el desarrollo de las activities y las funcionalidades de las pantallas, así como la lógica a implementar.
 
 Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
-
----
----
-
 
 ### 18) **Reunión - Daily (27/09/2024)**
-
-Relevamiento sobre los puntos cumplidos. Organización para finalizar los objetivos de la semana. 
-
+Relevamiento sobre los puntos cumplidos de la semana. Organizamos el trabajo para finalizar los objetivos de la semana en curso.
 
 Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
-
-
-
-
 
 ### 19) **Reunión - Daily (02/10/2024)**
+Durante esta reunión se compartieron los avances de cada integrante. Se discutió sobre los casos de testing y se dieron ejemplos prácticos. También compartimos conceptos de ciberseguridad y legislación aplicable, comparando con normas internacionales a las que algunos integrantes del equipo tuvieron acceso.
 
-En la reunion de hoy se compartieron los avances de cada uno. Se habló sobre el testing y se mostraron ejemplos prácticos de la materia. Compartimos el concepto de ciberseguridad y que entendiamos por ella. Compartimos parte de la legislación actual y comparamos con normas internacionales por la accesibilidad de algunos integrantes al material de un curso de Ciberseguridad de Google. Acordamos reunirnos el 16/09.
- 
-Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Veronica Vargas, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
+Nota: Verónica Vargas abandonó el proyecto antes de esta reunión.
 
--
+### 20) **Reunión - Daily (04/10/2024)**
+Se discutieron avances en Frontend y correcciones pendientes. El equipo se centró en finalizar la lógica para las pantallas de Login y comenzar con las pruebas relacionadas con la UI y ciberseguridad. Se repartieron tareas para las siguientes semanas.
 
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
 
+### 21) **Reunión - Daily (06/10/2024)**
+Se revisaron problemas en la integración de Frontend y Backend, retrasando algunas funcionalidades en favor de avanzar con los test cases. Se revisaron pendientes y prioridades, destacando la importancia de las pruebas de seguridad.
 
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
 
+### 22) **Reunión - Daily (09/10/2024)**
+Se hizo una revisión de los avances en las pruebas de autenticación con JWT. Se establecieron objetivos de validación para las siguientes pruebas y se asignaron las tareas pendientes a cada integrante para completar los test cases de ciberseguridad y asegurar el cumplimiento de los criterios de aceptación.
+
+Asistencia: Emilce Robles, Santiago Nicolas Bertorello, Ana Paula Velez, Pamela Grisel Ponce, Noah Nicanor Peralta Cassutti, Roni Duncan Gonzalez Martinez, Jorge Emanuel Pegoraro, Gonzalo Abel Olmedo y Marco Virinni.
